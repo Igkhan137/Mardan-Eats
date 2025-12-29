@@ -1,0 +1,7 @@
+{
+  "name": "Mardan Eats",
+  "description": "A comprehensive food delivery platform with dedicated panels for Customers, Restaurants, Riders, and Admins. Features real-time order tracking, menu management, and role-based access control.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
